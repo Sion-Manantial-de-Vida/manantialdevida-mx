@@ -1,0 +1,5 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": { "api/latido.js": { "includeFiles": "supabase-config.js" } },
+  "crons": [{ "path": "/api/latido", "schedule": "0 14 * * *" }]
+}
